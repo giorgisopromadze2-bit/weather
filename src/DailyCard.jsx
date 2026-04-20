@@ -76,7 +76,6 @@ const DailyCard = ({ weatherData }) => {
                             <div key={weekIndex} className="week-block">
                                 <h4 className="week-title">Week {weekIndex + 1}</h4>
                                 <div className="week-grid">
-                                    {console.log(filtered)}
                                     {week.map((item, index) => {
                                         const date = new Date(item.date);
                                         const dayName = (weekIndex === 0 && index === 0) ? "Today" : date.toLocaleDateString("en-US", {
